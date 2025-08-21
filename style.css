@@ -1,0 +1,663 @@
+/* ===== General Styles ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("../images/background-2.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+/* ===== Header & Navigation ===== */
+header {
+    background: #1abc9c;
+    padding: 20px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+
+}
+
+
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 20px;
+    text-shadow: black 1px 1px 1px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e74c3c;
+}
+
+
+.book-1{
+     color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: 20px;
+    text-shadow: black 1px 1px 1px;
+}
+
+/* ===== Hero Section ===== */
+/* Hero Section */
+.hero {
+    /* Existing styles from your code */
+    background: url('../images/hero.jpg') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+/* Container for text and button */
+.Text-size {
+    /* Ensures text and button are centered within the hero section */
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* "FIT FOR LIFE" title */
+.hero-title {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 5px;
+    letter-spacing: 5px;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow for better readability */
+
+}
+
+/* "BODY FITNESS" title */
+.hero-body-fitness {
+    font-size: 5rem; /* Large font size for the main heading */
+    font-weight: 800; /* Extra bold */
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow for better readability */
+    line-height: 1.1; /* Adjusts line height for spacing */
+}
+
+/* Introductory text */
+.hero-intro-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    max-width: 600px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Adds a subtle shadow for better readability */
+    line-height: 1.6;
+
+}
+
+/* Call-to-action button */
+.hero-button {
+    padding: 15px 40px;
+    background: #4B0082; /* This is a custom purple color to match the image, feel free to adjust */
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #5D3FD3; /* Lighter shade on hover */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .hero-body-fitness {
+        font-size: 3rem; /* Smaller font size on mobile */
+    }
+    .hero-title {
+        font-size: 1.2rem;
+    }
+    .hero-intro-text {
+        font-size: 1rem;
+    }
+    .hero-button {
+        padding: 12px 30px;
+    }
+}
+
+/* ===== Section Titles ===== */
+section h1 {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #1abc9c;
+}
+
+/* ===== Cards ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px 40px;
+    height: 500px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #e74c3c;
+}
+
+/* ===== Forms ===== */
+form {
+    max-width: 500px;
+    margin: 0 auto 50px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input, form textarea, form button {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+form button {
+    background: #1abc9c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #16a085;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    
+}
+
+.Home p{
+    text-align: center;
+}
+
+.feature-card img {
+    width: 300px !important;
+    border-radius: 20px;
+    box-shadow: black 0.5 0.5 0.5 0.5;
+}
+
+.services {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff;
+    height: 700px;
+}
+
+.services h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #f5f5f5;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #ff5722;
+}
+
+.service-card p {
+    color: #555;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.imgg {
+    width: 350px !important;
+    height: 400px !important;
+    
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    bottom: 30px;
+}
+
+.img-gold{
+    width: 350px !important;
+    height: 400px !important;
+    
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    bottom: 30px;
+}
+
+.img-vip{
+    width: 330px !important;
+    height: 400px !important;
+    
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    bottom: 30px;
+
+}
+
+.planss{
+    width: 300px;
+    height: 50px;
+    background-color: white;
+    margin-left: 40%;
+    border-radius: 30px;
+    margin-bottom: 50px;
+    
+}
+
+.planss h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+
+}
+
+.card h3{
+    font-size: 40px;
+    font-family: monospace;
+}
+
+.card p{
+    font-weight: bold    ;
+}
+
+
+.trainers{
+    width: 350px;
+    height: 50px;
+    background-color: white;
+    border-radius: 40px;
+    margin-bottom: 30px;
+    margin-left: 38%;
+}
+
+.trainers h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.bold-underline {
+    font-weight: bold;       /* makes it bold */
+    text-decoration: underline; /* adds underline */
+}
+
+
+.personal-train{
+    width: 300px !important;
+    height: 200px;
+    border-radius: 40px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+}
+
+.nutrition-plan{
+width: 300px !important;
+    height: 200px;
+    border-radius: 40px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+}
+
+.group-classes{
+    width: 300px !important;
+    height: 200px;
+    border-radius: 40px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+}
+
+.online-coaching{
+    width: 300px !important;
+    height: 200px;
+    border-radius: 40px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+}
+
+.chamara{
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-top: 40px;
+
+}
+
+.sayyaf{
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-top: 40px;
+}
+
+.hakeem{
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-top: 30px;
+
+}
+
+.bronze{
+    width: 350px;
+    height: 350px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-left: 40px;
+    
+    
+}
+
+.gold{
+    width: 350px;
+    height: 350px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-left: 40px;
+    margin-top: 45px;
+
+}
+
+.silver{
+    width: 350px;
+    height: 350px;
+    border-radius: 10px; /* optional: rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    /* x-offset | y-offset | blur-radius | color */
+    margin-left: 40px;
+    margin-top: 45px;
+
+}
+
+.access{
+    position: relative;
+    top: 20px;
+}
+
+.pt{
+    position: relative;
+    top: 20px;
+}
+
+.all{
+    position: relative;
+    top: 18px;
+}
+
+.transform-text {
+    font-size: 28px;             /* Bigger font */
+    font-weight: bold;           /* Bold text */
+    text-transform: uppercase;   /* Make all letters uppercase */
+    letter-spacing: 2px;         /* Add spacing between letters */
+    text-align: center;          /* Center text */
+    color: #222;                 /* Dark text color */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* Shadow for depth */
+    margin: 20px 0;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #ff9966, #ff5e62); /* Gradient BG */
+    color: white;                /* White text for contrast */
+    border-radius: 8px;          /* Rounded edges */
+    display: inline-block;
+    height: 80px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transform-text:hover {
+    transform: scale(1.1);       /* Zoom effect on hover */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* Stronger shadow */
+}
+
+
+.search-section {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.search-form input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-form button {
+  padding: 10px 20px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background: #005fa3;
+}
+
+
+.service-card {
+    display: block; /* make the entire link a block element */
+    text-decoration: none;
+    color: inherit; /* keep text color */
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Make the service card link a block element */
+.service-card {
+    display: block;             /* full block clickable */
+    text-decoration: none;      /* remove underline */
+    color: inherit;             /* keep text color */
+    border: 1px solid #ddd;     /* light border */
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #fff;     /* optional background */
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;         /* center content */
+}
+
+/* Hover effect for card */
+.service-card:hover {
+    transform: scale(1.05);    /* slight zoom on hover */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Image inside card */
+.service-card img {
+    width: 100%;
+    max-width: 200px;          /* optional, adjust size */
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Headings and paragraph styling */
+.service-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.service-card p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Container grid layout */
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.highlighted-text {
+    font-size: 1.2rem;           /* slightly larger text */
+    line-height: 1.8;            /* more readable */
+    color: #333;                 /* darker gray for readability */
+    background-color: #fff8e1;   /* subtle light background */
+    padding: 15px 20px;          /* spacing around text */
+    border-left: 5px solid #ff7f50; /* accent colored bar */
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* subtle shadow */
+}
+
+.service-header {
+    height: 400px; /* taller banner */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    background-color: #ff7f50; /* fallback color */
+    background-image: url('../images/online-coaching.jpg'); /* header image */
+    background-size: cover;    /* zoom & crop */
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.banner-text {
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.banner-text h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.banner-subtitle {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+    color: #f0f0f0;
+}
+
+.banner-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #fff;
+    color: #ff7f50;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.banner-btn:hover {
+    background: #ff7f50;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+ 
+footer p{
+    display: inline;
+}
+
+
+.workout-images{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 200px;
+        
+    }
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+}
